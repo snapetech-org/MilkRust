@@ -1,25 +1,10 @@
 # MilkRust
 
-[Build](#build) · [Browser apps](#apps) · [Desktop probe](#desktop-host-probe) · [CLI](#cli) · [Preset packs](docs/PRESET_PACKS.md) · [Content policy](docs/THIRD_PARTY_CONTENT_POLICY.md) · [Known gaps](GAPS.md)
+[![CI](https://github.com/snapetech/MilkRust/actions/workflows/ci.yml/badge.svg)](https://github.com/snapetech/MilkRust/actions/workflows/ci.yml)
 
-MilkRust is a Rust and WebAssembly visualizer engine extracted from slskR. Start with a preset you can redistribute. Use the CLI to inspect it and collect headless statistics. Then compare the result in the browser player or a native host. A successful parse does not establish that a renderer draws every effect correctly.
+MilkRust is the standalone Rust/WASM visualizer engine extracted from slskR.
 
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><a href="examples/sample-pack/presets/warm-scope.milk"><img src="docs/readme/warm-scope.webp" width="100%" alt="Warm Scope waveform with amber feedback trails" /></a><br /><sub>Warm Scope</sub></td>
-<td align="center" valign="top" width="50%"><a href="examples/sample-pack/presets/blue-shape.milk"><img src="docs/readme/blue-shape.webp" width="100%" alt="Blue Shape waveform through a six-sided polygon" /></a><br /><sub>Blue Shape</sub></td>
-</tr>
-</table>
-
-Select a preview to open its preset in the [sample pack](examples/sample-pack/manifest.json).
-
-## Components
-
-[![CI](https://github.com/snapetech-org/MilkRust/actions/workflows/ci.yml/badge.svg)](https://github.com/snapetech-org/MilkRust/actions/workflows/ci.yml)
-
-
-
-The workspace is organized around the following components.
+This repository is being prepared as the home for:
 
 - `milkrust-core`: preset parsing, expression evaluation, runtime frame generation, compatibility reports, geometry, and WebGPU batch builders.
 - `milkrust-pack`: portable preset pack manifests, loading, and validation.
