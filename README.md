@@ -1,10 +1,16 @@
 # MilkRust
 
-[![CI](https://github.com/snapetech/MilkRust/actions/workflows/ci.yml/badge.svg)](https://github.com/snapetech/MilkRust/actions/workflows/ci.yml)
+[Build](#build) · [Browser apps](#apps) · [Desktop probe](#desktop-host-probe) · [CLI](#cli) · [Preset packs](docs/PRESET_PACKS.md) · [Content policy](docs/THIRD_PARTY_CONTENT_POLICY.md) · [Known gaps](GAPS.md)
 
-MilkRust is the standalone Rust/WASM visualizer engine extracted from slskR.
+MilkRust is a Rust and WebAssembly visualizer engine extracted from slskR. Start with a preset you can redistribute. Use the CLI to inspect it and collect headless statistics. Then compare the result in the browser player or a native host. A successful parse does not establish that a renderer draws every effect correctly.
 
-This repository is being prepared as the home for:
+## Components
+
+[![CI](https://github.com/snapetech-org/MilkRust/actions/workflows/ci.yml/badge.svg)](https://github.com/snapetech-org/MilkRust/actions/workflows/ci.yml)
+
+
+
+The workspace is organized around the following components.
 
 - `milkrust-core`: preset parsing, expression evaluation, runtime frame generation, compatibility reports, geometry, and WebGPU batch builders.
 - `milkrust-pack`: portable preset pack manifests, loading, and validation.
